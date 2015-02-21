@@ -1,7 +1,5 @@
 Welcome to the phone-book wiki!
 
-I am going to tell you, why I chose [PostgreSQL](http://www.postgresql.org/) and what were my first steps into it. I believe in the fact, that **Open source software rules and will always rule the crazy little thing called IT**, it is made with the passion not to sell it as fast as it is only possible, but to make one software, which is capable of satisfying everyone's needs.
-
 The installation process depends on what operating system you have:
  * [Windows](https://wiki.postgresql.org/wiki/Running_%26_Installing_PostgreSQL_On_Native_Windows)
  * [Linux/Ubuntu](https://help.ubuntu.com/community/PostgreSQL)
